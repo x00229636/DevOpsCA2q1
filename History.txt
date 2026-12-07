@@ -523,3 +523,18 @@
   523  ls
   524  whoami > Me.txt
   525  history > History.txt
+  526  git add .
+  527  git commit -m "add Me and History"
+  528  git push
+  529  name: HTML CI/CD Pipeline
+  530  on:
+  531  jobs:
+  532  git add .
+  533  git commit -m "move cicd.yml to workflows and fix errors"
+  534  git push -u origin main
+  535  echo "" >> index.html
+  536  git add .
+  537  git commit -m "edit index.html to trigger CICD"
+  538  git push
+  539  whoami > Me.txt
+  540  history > History.txt
